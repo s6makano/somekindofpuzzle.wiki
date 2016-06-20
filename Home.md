@@ -17,8 +17,8 @@ Dadurch kann das Spiel komplett haskellintern umgesetzt werden und wir lernen di
 
 Entwicklungsplan:  
 21.6. Absegnung des Projektes  
-26.6. Gestaltung eines Interfaces mit wx + Algorithmus zur Kontrolle eines gültigen Weges  
+30.6. Gestaltung eines Interfaces mit wx + Algorithmus zur Kontrolle eines gültigen Weges  
       dafür bereits Umsetzung von Blockade  
-3.7.  Algorithmus zu Erstellung einer Spielinstanz  
+10.7.  Algorithmus zu Erstellung einer Spielinstanz  
       dafür weitere Elemente  
 bis zu Projektabgabe: Tuning an Schwierigkeit und Erstellung weiterer Elemente  
