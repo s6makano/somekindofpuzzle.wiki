@@ -3,8 +3,8 @@ by s6makano and s6jogrun
 
 Beschreibung:  
 Es soll ein Rätselspiel werden, bei dem man das gesamte Spielfeld inklusive Start- und Endfeld sieht. Ein gültiger Weg ist eine Linie vom Start zum Ziel. Dabei ist das Spielfeld diskret, vermutlich in Form von dargestellten Plättchen. Jedes einzelne dieser soll interaktiv angeklickt werden können, wodurch es in den Weg eingebunden bzw. wieder aus diesem entfernt wird.  
-Die Schwierigkeit besteht darin, dass verschiedene Elemente Voraussetzungen an den Weg stellen. Beginnend mit einfachen Blockaden wird es später auch an Felder geben, die x Teile in der direkten Umgebung des Feldes fordern. Bleibt Zeit über, könnten auch interaktive Elemente wie plättchenbewegende Schalter umgesetzt werden.
-Mit fortschreitendem Level gibt es mehr Elemente und damit weniger Möglichkeiten für einen gültigen Zug, wodurch der Schwierigkeitsgrad ansteigt.  
+Die Schwierigkeit besteht darin, dass verschiedene Elemente Voraussetzungen an den Weg stellen. Beginnend mit einfachen Blockaden wird es später auch an Felder geben, die x Teile in der direkten Umgebung des Feldes fordern. Bleibt Zeit über, könnten auch interaktive Elemente wie plättchenbewegende Schalter umgesetzt werden.  
+Alle Elementideen müssen natürlich auf Praktikabilität untersucht werden. Mit fortschreitendem Level gibt es mehr Elemente und damit weniger Möglichkeiten für einen gültigen Zug, wodurch der Schwierigkeitsgrad ansteigt.  
 
 Der Quellcode wird zwei Schwerpunkte haben. Da die Lösung nicht eindeutig sein muss, wird es eine Routine geben, die überprüft, ob ein abgegebener Zug eine Lösung darstellt.  
 Der Hauptfokus wird jedoch auf einer zufälligen Erstellung der Rätsel liegen, indem mit einem leeren Spielfeld, einem Weg darauf und einer Liste von einzubauenden Elementen ein Level erstellt wird. Dabei werden nach und nach Elemente aus der Liste in das Spielfeld integriert, sodass der vorliegende Weg noch immer eine Lösung darstellt (um Lösbarkeit zu garantieren), bis gemäß des Schwierigkeitsgrades genug Elemente integriert wurden.  
