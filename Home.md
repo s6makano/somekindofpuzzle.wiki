@@ -13,7 +13,7 @@ Eine Umsetzung in reinem Haskell wird uns den Vorteil bringen, dass wir die Mög
 
 Für das Interface wollen wird wx-package benutzen, wie es beispielsweise nachfolgendes Spiel benutzt:  
 https://hackage.haskell.org/package/babylon  
-Dadurch kann das Spiel komplett haskellintern umgesetzt werden.  
+Dadurch kann das Spiel komplett haskellintern umgesetzt werden und wir lernen direkt am praktischen Beispiel, wie man ein interaktives Interface umsetzt.  
 
 Entwicklungsplan:  
 21.6. Absegnung des Projektes  
