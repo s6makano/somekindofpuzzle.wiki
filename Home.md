@@ -8,7 +8,8 @@ Mit fortschreitendem Level gibt es mehr Elemente und damit weniger Möglichkeite
 
 Der Quellcode wird zwei Schwerpunkte haben. Da die Lösung nicht eindeutig sein muss, wird es eine Routine geben, die überprüft, ob ein abgegebener Zug eine Lösung darstellt.  
 Der Hauptfokus wird jedoch auf einer zufälligen Erstellung der Rätsel liegen, indem mit einem leeren Spielfeld, einem Weg darauf und einer Liste von einzubauenden Elementen ein Level erstellt wird. Dabei werden nach und nach Elemente aus der Liste in das Spielfeld integriert, sodass der vorliegende Weg noch immer eine Lösung darstellt (um Lösbarkeit zu garantieren), bis gemäß des Schwierigkeitsgrades genug Elemente integriert wurden.  
-Die Elemente sollen dabei modular eine eigene Typklasse bilden, sodass der eigentlich Algorithmus nur abstrakt mit einem Datentyp Element arbeitet. Dadurch können, wenn der Kern des Projektes steht, in der verbliebenen Zeit weitere Elemente ausgedacht und integriert werden.  
+Die Elemente sollen dabei ein Datentyp sein, sodass der eigentliche Algorithmus nur abstrakt mit einem Datentyp Element arbeitet. Dadurch können, wenn der Kern des Projektes steht, in der verbliebenen Zeit weitere Elemente ausgedacht und integriert werden.  
+Eine Umsetzung in reinem Haskell wird uns den Vorteil bringen, dass wir die Möglichkeiten unter anderem von lazy evaluation (für ein Terminieren in praktikabler Zeit) und Monaden nutzen können.
 
 Für das Interface wollen wird wx-package benutzen, wie es beispielsweise nachfolgendes Spiel benutzt:  
 https://hackage.haskell.org/package/babylon  
