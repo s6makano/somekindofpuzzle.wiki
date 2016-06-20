@@ -1,7 +1,7 @@
-somekindofpuzzle
+somekindofpuzzle  
 by s6makano and s6jogrun
 
-Beschreibung:
+Beschreibung:  
 Es soll ein Rätselspiel werden, bei dem man das gesamte Spielfeld inklusive Start- und Endfeld sieht. Ein gültiger Weg ist eine Linie vom Start zum Ziel. Dabei ist das Spielfeld diskret, vermutlich in Form von dargestellten Plättchen. Jedes einzelne dieser soll interaktiv angeklickt werden können, wodurch es in den Weg eingebunden bzw. wieder aus diesem entfernt wird.
 Die Schwierigkeit besteht darin, dass verschiedene Elemente Voraussetzungen an den Weg stellen. Beginnend mit einfachen Blockaden sind, wenn die Umsetzung des Projektes nicht auf unerwartete Hindernisse stößt, auch interaktive Elemente wie Schalter, die Plättchen bewegen, geplant.
 Mit fortschreitendem Level gibt es mehr Elemente und damit weniger Möglichkeiten für einen gültigen Zug, wodurch der Schwierigkeitsgrad ansteigt.
@@ -14,10 +14,10 @@ Für das Interface wollen wird wx-package benutzen, wie es beispielsweise nachfo
 https://hackage.haskell.org/package/babylon
 Dadurch kann das Spiel komplett haskellintern umgesetzt werden.
 
-Entwicklungsplan:
-21.6. Absegnung des Projektes
-26.6. Gestaltung eines Interfaces mit wx + Algorithmus zur Kontrolle eines gültigen Weges
-      dafür bereits Umsetzung von Blockade
-3.7.  Algorithmus zu Erstellung einer Spielinstanz
-      dafür weitere Elemente
-bis zu Projektabgabe: Tuning an Schwierigkeit und Erstellung weiterer Elemente
+Entwicklungsplan:  
+21.6. Absegnung des Projektes  
+26.6. Gestaltung eines Interfaces mit wx + Algorithmus zur Kontrolle eines gültigen Weges  
+      dafür bereits Umsetzung von Blockade  
+3.7.  Algorithmus zu Erstellung einer Spielinstanz  
+      dafür weitere Elemente  
+bis zu Projektabgabe: Tuning an Schwierigkeit und Erstellung weiterer Elemente  
